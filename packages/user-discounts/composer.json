@@ -1,0 +1,21 @@
+{
+    "name": "kinjal/user-discounts",
+    "description": "Reusable Laravel package for user-level discounts",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Kinjal\\UserDiscounts\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Kinjal\\UserDiscounts\\UserDiscountsServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.1"
+    }
+}
